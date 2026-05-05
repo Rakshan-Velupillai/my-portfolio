@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rakshan Velupillai | Portfolio HUD</title>
+    <!-- Google Fonts for futuristic look -->
+    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Particle Background -->
+    <canvas id="particles-canvas"></canvas>
+
+    <!-- Boot-up Sequence Overlay -->
+    <div id="boot-screen" class="boot-screen">
+        <div class="boot-content">
+            <div class="spinner"></div>
+            <p id="jarvis-text" class="jarvis-text"></p>
+        </div>
+    </div>
+
+    <!-- Main HUD Interface -->
+    <main id="hud-interface" class="hud-interface hidden">
+        
+        <!-- HUD Borders & Accents -->
+        <div class="hud-border top-left"></div>
+        <div class="hud-border top-right"></div>
+        <div class="hud-border bottom-left"></div>
+        <div class="hud-border bottom-right"></div>
+        
+        <!-- Crosshairs & Decorative elements -->
+        <div class="crosshair top"></div>
+        <div class="crosshair bottom"></div>
+        <div class="crosshair left"></div>
+        <div class="crosshair right"></div>
+
+        <!-- System Status Bar -->
+        <header class="status-bar">
+            <div class="status-item">SYS_VER: <span class="highlight">MARK RV-I</span></div>
+            <div class="status-item">POWER: <span class="highlight glow-blue">100%</span></div>
+            <div class="status-item" id="clock">00:00:00</div>
+        </header>
+
+        <!-- Navigation arrows only — indicators moved to footer -->
+        <nav class="carousel-nav">
+            <button class="nav-btn prev-btn" id="prevBtn" title="Previous Suit">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+            </button>
+            <button class="nav-btn next-btn" id="nextBtn" title="Next Suit">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+            </button>
+        </nav>
+
+        <!-- 3D Carousel Scene -->
+        <div class="scene">
+            <div class="carousel" id="carousel">
+                
+                <!-- Section 1: Hero (MARK I) -->
+                <section class="carousel-item" data-title="MARK I: OVERVIEW">
+                    <div class="panel">
+                        <div class="panel-header">
+                            <h2>IDENTITY.DAT</h2>
+                            <div class="line"></div>
+                        </div>
+                        <div class="panel-content text-center">
+                            <div class="arc-reactor-avatar">
+                                <div class="core"></div>
+                                <div class="ring"></div>
+                            </div>
+                            <h1 class="glitch" data-text="RAKSHAN VELUPILLAI">RAKSHAN VELUPILLAI</h1>
+                            <h3 class="role-text">ASPIRING SOFTWARE ENGINEER</h3>
+                            <p class="typewriter-delay">Passionate about building efficient, user-friendly applications.</p>
+                            <div style="display: flex; flex-direction: column; align-items: center; gap: 0.75rem; margin-top: 1rem;">
+                                <button class="hud-btn" onclick="document.getElementById('nextBtn').click()">INITIALIZE TOUR</button>
+                                <a href="RAKSHAN VELUPILLAI_resume.pdf" class="hud-btn" download style="display: inline-block; width: auto; min-width: 180px;">DOWNLOAD RESUME</a>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Section 2: About (MARK II) -->
+                <section class="carousel-item" data-title="MARK II: ABOUT">
+                    <div class="panel">
+                        <div class="panel-header">
+                            <h2>BIO_METRICS.DAT</h2>
+                            <div class="line"></div>
+                        </div>
+                        <div class="panel-content row">
+                            <div class="col img-col">
+                                <div class="hologram-img placeholder-img">
+                                    <!-- <span>[IMAGE DATA MISSING]</span> -->
+                                     <img src="ph.jpeg" alt="Description" width="360" height="250"/>
+                                </div>
+                            </div>
+                            <div class="col">
+                                <h3>CLASSIFIED PROFILE</h3>
+                                <p>Aspiring software engineer passionate about building efficient, user-friendly applications using front-end tools. Proficient with Git for version control and AWS for scalable cloud deployment.</p>
+                                <ul class="tech-list">
+                                    <li><strong>LOCATION:</strong> COIMBATORE</li>
+                                    <li><strong>EDUCATION:</strong> BE - CSE, Sri Shakthi Institute (CGPA: 7.79)</li>
+                                    <li><strong>STATUS:</strong> OPEN TO MISSIONS</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Section 3: Skills (MARK III) -->
+                <section class="carousel-item" data-title="MARK III: SKILLS">
+                    <div class="panel">
+                        <div class="panel-header">
+                            <h2>WEAPONRY.DAT</h2>
+                            <div class="line"></div>
+                        </div>
+                        <div class="panel-content">
+                            <div class="skills-grid">
+                                <div class="skill-item">
+                                    <div class="skill-name">JAVA / WEB (HTML, CSS, REACT)</div>
+                                    <div class="skill-bar"><div class="fill" style="width: 90%;"></div></div>
+                                </div>
+                                <div class="skill-item">
+                                    <div class="skill-name">DEVOPS (AWS, MAVEN, JENKINS, DOCKER)</div>
+                                    <div class="skill-bar"><div class="fill glow-red" style="width: 85%;"></div></div>
+                                </div>
+                                <div class="skill-item">
+                                    <div class="skill-name">DATABASES (MYSQL, MONGODB)</div>
+                                    <div class="skill-bar"><div class="fill glow-gold" style="width: 80%;"></div></div>
+                                </div>
+                                <div class="skill-item">
+                                    <div class="skill-name">TOOLS (GIT/GITHUB, POSTMAN)</div>
+                                    <div class="skill-bar"><div class="fill" style="width: 88%;"></div></div>
+                                </div>
+                                <div class="skill-item">
+                                    <div class="skill-name">CORE (DSA, DBMS)</div>
+                                    <div class="skill-bar"><div class="fill glow-blue" style="width: 92%;"></div></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Section 4: Projects (MARK IV) -->
+                <section class="carousel-item" data-title="MARK IV: PROJECTS">
+                    <div class="panel" style="max-height: 80vh; overflow-y: auto;">
+                        <div class="panel-header">
+                            <h2>ARCHIVES.DAT</h2>
+                            <div class="line"></div>
+                        </div>
+                        <div class="panel-content">
+                            <div class="projects-grid">
+                                <div class="project-card active">
+                                    <div class="card-glow"></div>
+                                    <h4>DEVOPS PIPELINE</h4>
+                                    <p>Automated Deployment of a Java Web App on AWS via Jenkins, Docker, and Terraform.</p>
+                                    <a href="#" class="hud-link">[VIEW ARCHIVE]</a>
+                                </div>
+                                <div class="project-card">
+                                    <div class="card-glow"></div>
+                                    <h4>FOOD REC SYSTEM</h4>
+                                    <p>MERN stack app with intelligent food recommendations based on user preferences.</p>
+                                    <a href="https://food-recommendation.netlify.app" class="hud-link">[VIEW ARCHIVE]</a>
+                                </div>
+                                <div class="project-card">
+                                    <div class="card-glow"></div>
+                                    <h4>GovBot-India</h4>
+                                    <p>AI-powered chatbot that helps Indian citizens discover and apply for government schemes in their regional language.</p>
+                                    <a href="https://govbot-india.netlify.app" class="hud-link">[VIEW ARCHIVE]</a>
+                                </div>
+                                <div class="project-card">
+                                    <div class="card-glow"></div>
+                                    <h4>EXPENSE TRACKER</h4>
+                                    <p>Java console application using OOP and Collections to track expenses.</p>
+                                    <a href="#" class="hud-link">[VIEW ARCHIVE]</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Section 5: Contact (MARK V) -->
+                <section class="carousel-item" data-title="MARK V: COMM LINK">
+                    <div class="panel">
+                        <div class="panel-header">
+                            <h2>COMMUNICATIONS.DAT</h2>
+                            <div class="line"></div>
+                        </div>
+                        <div class="panel-content text-center">
+                            <h3>ESTABLISH SECURE CONNECTION</h3>
+                            <p>Send coordinates or message data directly to my personal server.</p>
+                            <form class="hud-form" onsubmit="event.preventDefault(); alert('Transmission Sent.');">
+                                <input type="text" placeholder="TRANSMITTER ID (NAME)" required>
+                                <input type="email" placeholder="RETURN FREQUENCY (EMAIL)" required>
+                                <textarea placeholder="ENCRYPTED MESSAGE..." rows="4" required></textarea>
+                                <button type="submit" class="hud-btn mt-4">TRANSMIT</button>
+                            </form>
+                            <div class="social-links mt-4">
+                                <a href="https://github.com/Rakshan-Velupillai" class="icon-link" target="_blank">GITHUB</a> | 
+                                <a href="https://www.linkedin.com/in/rakshan-velupillai-522b15276/" class="icon-link" target="_blank">LINKEDIN</a> | 
+                                <a href="mailto:Rakshanvelupillai@gmail.com" class="icon-link">EMAIL</a>
+                            </div>
+                            <p class="mt-4" style="font-size: 0.8rem; color: var(--text-muted); margin-top: 1rem;">Phone: 8667690172</p>
+                        </div>
+                    </div>
+                </section>
+
+            </div>
+        </div>
+
+        <!-- Footer bar: title + dot indicators -->
+        <footer class="footer-bar">
+            <div class="footer-title" id="current-title">MARK I: OVERVIEW</div>
+            <div class="nav-indicators" id="nav-indicators"></div>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
