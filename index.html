@@ -1,13 +1,17 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Rakshan Velupillai | Portfolio HUD</title>
     <!-- Google Fonts for futuristic look -->
-    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Share+Tech+Mono&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
 
     <!-- Particle Background -->
@@ -23,13 +27,13 @@
 
     <!-- Main HUD Interface -->
     <main id="hud-interface" class="hud-interface hidden">
-        
+
         <!-- HUD Borders & Accents -->
         <div class="hud-border top-left"></div>
         <div class="hud-border top-right"></div>
         <div class="hud-border bottom-left"></div>
         <div class="hud-border bottom-right"></div>
-        
+
         <!-- Crosshairs & Decorative elements -->
         <div class="crosshair top"></div>
         <div class="crosshair bottom"></div>
@@ -38,7 +42,7 @@
 
         <!-- System Status Bar -->
         <header class="status-bar">
-            <div class="status-item">SYS_VER: <span class="highlight">MARK RV-I</span></div>
+            <div class="status-item">USER_ID: <span class="highlight">RAKSHAN VELUPILLAI</span></div>
             <div class="status-item">POWER: <span class="highlight glow-blue">100%</span></div>
             <div class="status-item" id="clock">00:00:00</div>
         </header>
@@ -46,19 +50,23 @@
         <!-- Navigation arrows only — indicators moved to footer -->
         <nav class="carousel-nav">
             <button class="nav-btn prev-btn" id="prevBtn" title="Previous Suit">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M15 18l-6-6 6-6" />
+                </svg>
             </button>
             <button class="nav-btn next-btn" id="nextBtn" title="Next Suit">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M9 18l6-6-6-6" />
+                </svg>
             </button>
         </nav>
 
         <!-- 3D Carousel Scene -->
         <div class="scene">
             <div class="carousel" id="carousel">
-                
+
                 <!-- Section 1: Hero (MARK I) -->
-                <section class="carousel-item" data-title="MARK I: OVERVIEW">
+                <section class="carousel-item" data-title="OVERVIEW">
                     <div class="panel">
                         <div class="panel-header">
                             <h2>IDENTITY.DAT</h2>
@@ -71,17 +79,22 @@
                             </div>
                             <h1 class="glitch" data-text="RAKSHAN VELUPILLAI">RAKSHAN VELUPILLAI</h1>
                             <h3 class="role-text">ASPIRING SOFTWARE ENGINEER</h3>
-                            <p class="typewriter-delay">Passionate about building efficient, user-friendly applications.</p>
-                            <div style="display: flex; flex-direction: column; align-items: center; gap: 0.75rem; margin-top: 1rem;">
-                                <button class="hud-btn" onclick="document.getElementById('nextBtn').click()">INITIALIZE TOUR</button>
-                                <a href="RAKSHAN VELUPILLAI_resume.pdf" class="hud-btn" download style="display: inline-block; width: auto; min-width: 180px;">DOWNLOAD RESUME</a>
+                            <p class="typewriter-delay">Passionate about building efficient, user-friendly applications.
+                            </p>
+                            <div
+                                style="display: flex; flex-direction: column; align-items: center; gap: 0.75rem; margin-top: 1rem;">
+                                <button class="hud-btn" onclick="document.getElementById('nextBtn').click()">INITIALIZE
+                                    TOUR</button>
+                                <a href="RAKSHAN VELUPILLAI_resume.pdf" target="_blank" rel="noopener noreferrer"
+                                    class="hud-btn" download
+                                    style="display: inline-block; width: auto; min-width: 180px;">DOWNLOAD RESUME</a>
                             </div>
                         </div>
                     </div>
                 </section>
 
                 <!-- Section 2: About (MARK II) -->
-                <section class="carousel-item" data-title="MARK II: ABOUT">
+                <section class="carousel-item" data-title="ABOUT">
                     <div class="panel">
                         <div class="panel-header">
                             <h2>BIO_METRICS.DAT</h2>
@@ -91,15 +104,17 @@
                             <div class="col img-col">
                                 <div class="hologram-img placeholder-img">
                                     <!-- <span>[IMAGE DATA MISSING]</span> -->
-                                     <img src="ph.jpeg" alt="Description" width="360" height="250"/>
+                                    <img src="ph.jpeg" alt="Description" width="360" height="250" />
                                 </div>
                             </div>
                             <div class="col">
                                 <h3>CLASSIFIED PROFILE</h3>
-                                <p>Aspiring software engineer passionate about building efficient, user-friendly applications using front-end tools. Proficient with Git for version control and AWS for scalable cloud deployment.</p>
+                                <p>Aspiring software engineer passionate about building efficient, user-friendly
+                                    applications using front-end tools. Proficient with Git for version control and AWS
+                                    for scalable cloud deployment.</p>
                                 <ul class="tech-list">
                                     <li><strong>LOCATION:</strong> COIMBATORE</li>
-                                    <li><strong>EDUCATION:</strong> BE - CSE, Sri Shakthi Institute (CGPA: 7.79)</li>
+                                    <li><strong>EDUCATION:</strong> BE - CSE, Sri Shakthi Institute (CGPA: 7.72)</li>
                                     <li><strong>STATUS:</strong> OPEN TO MISSIONS</li>
                                 </ul>
                             </div>
@@ -108,41 +123,99 @@
                 </section>
 
                 <!-- Section 3: Skills (MARK III) -->
-                <section class="carousel-item" data-title="MARK III: SKILLS">
+                <section class="carousel-item" data-title="SKILLS">
                     <div class="panel">
                         <div class="panel-header">
-                            <h2>WEAPONRY.DAT</h2>
+                            <h2>SKILLS.DAT</h2>
                             <div class="line"></div>
                         </div>
                         <div class="panel-content">
-                            <div class="skills-grid">
-                                <div class="skill-item">
-                                    <div class="skill-name">JAVA / WEB (HTML, CSS, REACT)</div>
-                                    <div class="skill-bar"><div class="fill" style="width: 90%;"></div></div>
+                            <div class="skills-cards-grid">
+
+                                <!-- Card 1: Languages -->
+                                <div class="skills-card theme-blue">
+                                    <div class="skills-card-header">
+                                        <h3>LANGUAGES.DAT</h3>
+                                        <span class="module-id">MOD_01</span>
+                                    </div>
+                                    <div class="skills-tags">
+                                        <span class="skill-tag">Java</span>
+                                        <span class="skill-tag">JavaScript</span>
+                                        <span class="skill-tag">HTML</span>
+                                        <span class="skill-tag">CSS</span>
+                                        <span class="skill-tag">Bootstrap</span>
+                                        <span class="skill-tag">SQL</span>
+                                        <span class="skill-tag">PL/SQL</span>
+                                    </div>
                                 </div>
-                                <div class="skill-item">
-                                    <div class="skill-name">DEVOPS (AWS, MAVEN, JENKINS, DOCKER)</div>
-                                    <div class="skill-bar"><div class="fill glow-red" style="width: 85%;"></div></div>
+
+                                <!-- Card 2: Technologies -->
+                                <div class="skills-card theme-red">
+                                    <div class="skills-card-header">
+                                        <h3>TECH_STACK.DAT</h3>
+                                        <span class="module-id">MOD_02</span>
+                                    </div>
+                                    <div class="skills-tags">
+                                        <span class="skill-tag">React.js</span>
+                                        <span class="skill-tag">Spring Boot</span>
+                                        <span class="skill-tag">Hibernate</span>
+                                        <span class="skill-tag">Firebase</span>
+                                        <span class="skill-tag">Node.js</span>
+                                        <span class="skill-tag">Express.js</span>
+                                        <span class="skill-tag">MongoDB</span>
+                                        <span class="skill-tag">MySQL</span>
+                                    </div>
                                 </div>
-                                <div class="skill-item">
-                                    <div class="skill-name">DATABASES (MYSQL, MONGODB)</div>
-                                    <div class="skill-bar"><div class="fill glow-gold" style="width: 80%;"></div></div>
+
+                                <!-- Card 3: DevOps & Tools -->
+                                <div class="skills-card theme-gold">
+                                    <div class="skills-card-header">
+                                        <h3>DEVOPS & TOOLS.DAT</h3>
+                                        <span class="module-id">MOD_03</span>
+                                    </div>
+                                    <div class="skills-tags">
+                                        <span class="skill-tag">AWS</span>
+                                        <span class="skill-tag">Maven</span>
+                                        <span class="skill-tag">Docker</span>
+                                        <span class="skill-tag">Jenkins</span>
+                                        <span class="skill-tag">Terraform</span>
+                                        <span class="skill-tag">Git</span>
+                                        <span class="skill-tag">GitHub</span>
+                                        <span class="skill-tag">Postman</span>
+                                        <span class="skill-tag">Railway</span>
+                                        <span class="skill-tag">Netlify</span>
+                                        <span class="skill-tag">JUnit</span>
+                                        <span class="skill-tag">Mockito</span>
+                                    </div>
                                 </div>
-                                <div class="skill-item">
-                                    <div class="skill-name">TOOLS (GIT/GITHUB, POSTMAN)</div>
-                                    <div class="skill-bar"><div class="fill" style="width: 88%;"></div></div>
+
+                                <!-- Card 4: Concepts -->
+                                <div class="skills-card theme-green">
+                                    <div class="skills-card-header">
+                                        <h3>CONCEPTS.DAT</h3>
+                                        <span class="module-id">MOD_04</span>
+                                    </div>
+                                    <div class="skills-tags">
+                                        <span class="skill-tag">OOP</span>
+                                        <span class="skill-tag">DSA</span>
+                                        <span class="skill-tag">DBMS</span>
+                                        <span class="skill-tag">REST API</span>
+                                        <span class="skill-tag">JWT Auth</span>
+                                        <span class="skill-tag">Spring Security</span>
+                                        <span class="skill-tag">Microservices</span>
+                                        <span class="skill-tag">MVC Architecture</span>
+                                        <span class="skill-tag">Unit Testing</span>
+
+                                    </div>
                                 </div>
-                                <div class="skill-item">
-                                    <div class="skill-name">CORE (DSA, DBMS)</div>
-                                    <div class="skill-bar"><div class="fill glow-blue" style="width: 92%;"></div></div>
-                                </div>
+
                             </div>
                         </div>
                     </div>
                 </section>
 
                 <!-- Section 4: Projects (MARK IV) -->
-                <section class="carousel-item" data-title="MARK IV: PROJECTS">
+                <section class="carousel-item" data-title="PROJECTS">
                     <div class="panel" style="max-height: 80vh; overflow-y: auto;">
                         <div class="panel-header">
                             <h2>ARCHIVES.DAT</h2>
@@ -150,29 +223,37 @@
                         </div>
                         <div class="panel-content">
                             <div class="projects-grid">
-                                <div class="project-card active">
+                                <div class="project-card">
                                     <div class="card-glow"></div>
-                                    <h4>DEVOPS PIPELINE</h4>
-                                    <p>Automated Deployment of a Java Web App on AWS via Jenkins, Docker, and Terraform.</p>
-                                    <a href="https://github.com/Rakshan-Velupillai/pro2" class="hud-link">[VIEW ARCHIVE]</a>
+                                    <h4>MBACMS</h4>
+                                    <p>Medical Billing & Claims Management System supporting patient onboarding,
+                                        automated invoices, and insurance claim adjudication.</p>
+                                    <a href="https://mbacms.netlify.app/" class="hud-link" target="_blank"
+                                        rel="noopener noreferrer">[VIEW ARCHIVE]</a>
                                 </div>
                                 <div class="project-card">
                                     <div class="card-glow"></div>
                                     <h4>FOOD REC SYSTEM</h4>
-                                    <p>MERN stack app with intelligent food recommendations based on user preferences.</p>
-                                    <a href="https://food-recommendation.netlify.app" class="hud-link">[VIEW ARCHIVE]</a>
+                                    <p>MERN stack app with intelligent food recommendations based on user preferences.
+                                    </p>
+                                    <a href="https://food-recommendation.netlify.app" class="hud-link" target="_blank"
+                                        rel="noopener noreferrer">[VIEW ARCHIVE]</a>
                                 </div>
                                 <div class="project-card">
                                     <div class="card-glow"></div>
                                     <h4>GovBot-India</h4>
-                                    <p>AI-powered chatbot that helps Indian citizens discover and apply for government schemes in their regional language.</p>
-                                    <a href="https://govbot-india.netlify.app" class="hud-link">[VIEW ARCHIVE]</a>
+                                    <p>AI-powered chatbot that helps Indian citizens discover and apply for government
+                                        schemes in their regional language.</p>
+                                    <a href="https://govbot-india.netlify.app" class="hud-link" target="_blank"
+                                        rel="noopener noreferrer">[VIEW ARCHIVE]</a>
                                 </div>
-                                <div class="project-card">
+                                <div class="project-card active">
                                     <div class="card-glow"></div>
-                                    <h4>EXPENSE TRACKER</h4>
-                                    <p>Java console application using OOP and Collections to track expenses.</p>
-                                    <a href="#" class="hud-link">[VIEW ARCHIVE]</a>
+                                    <h4>DEVOPS PIPELINE</h4>
+                                    <p>Automated Deployment of a Java Web App on AWS via Jenkins, Docker, and Terraform.
+                                    </p>
+                                    <a href="https://github.com/Rakshan-Velupillai/pro2" class="hud-link"
+                                        target="_blank" rel="noopener noreferrer">[VIEW ARCHIVE]</a>
                                 </div>
                             </div>
                         </div>
@@ -180,7 +261,7 @@
                 </section>
 
                 <!-- Section 5: Contact (MARK V) -->
-                <section class="carousel-item" data-title="MARK V: COMM LINK">
+                <section class="carousel-item" data-title="COMM LINK">
                     <div class="panel">
                         <div class="panel-header">
                             <h2>COMMUNICATIONS.DAT</h2>
@@ -196,11 +277,14 @@
                                 <button type="submit" class="hud-btn mt-4">TRANSMIT</button>
                             </form>
                             <div class="social-links mt-4">
-                                <a href="https://github.com/Rakshan-Velupillai" class="icon-link" target="_blank">GITHUB</a> | 
-                                <a href="https://www.linkedin.com/in/rakshan-velupillai-522b15276/" class="icon-link" target="_blank">LINKEDIN</a> | 
+                                <a href="https://github.com/Rakshan-Velupillai" class="icon-link" target="_blank"
+                                    rel="noopener noreferrer">GITHUB</a> |
+                                <a href="https://www.linkedin.com/in/rakshan-velupillai-522b15276/" class="icon-link"
+                                    target="_blank" rel="noopener noreferrer">LINKEDIN</a> |
                                 <a href="mailto:Rakshanvelupillai@gmail.com" class="icon-link">EMAIL</a>
                             </div>
-                            <p class="mt-4" style="font-size: 0.8rem; color: var(--text-muted); margin-top: 1rem;">Phone: 8667690172</p>
+                            <p class="mt-4" style="font-size: 0.8rem; color: var(--text-muted); margin-top: 1rem;">
+                                Phone: 8667690172</p>
                         </div>
                     </div>
                 </section>
@@ -218,4 +302,5 @@
 
     <script src="script.js"></script>
 </body>
+
 </html>
